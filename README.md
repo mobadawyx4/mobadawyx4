@@ -6,8 +6,8 @@ Bug hunter from Egypt, into web security and penetration testing. I like breakin
 
 ## 🔭 Featured projects
 - **[MetaClean](https://github.com/mobadawyx4/MetaClean)** — Image metadata intelligence, privacy analysis & sanitization platform. Scan → analyze risk → clean selected metadata → independently verify → report. Python, PySide6, ExifTool. [Live Web Demo](https://mobadawyx4.github.io/MetaClean/)
-- **[BundleScope](https://github.com/mobadawyx4/BundleScope)** — Self-contained JS bundle collector and sensitive-data analyzer. Scope-gated, zero dependencies, local UI.
-- **[bug-bounty-arsenal](https://github.com/mobadawyx4/bug-bounty-arsenal)** — Curated bug bounty checklists, payloads, gf patterns and report templates. Small, organized, authorized-use only.
+- **[js-secret-scanner](https://github.com/mobadawyx4/js-secret-scanner)** — Scan a website's JavaScript for exposed secrets and endpoints — scope-gated, zero dependencies, local UI.
+- **[bug-bounty-toolkit](https://github.com/mobadawyx4/bug-bounty-toolkit)** — Bug bounty checklists, payloads, gf patterns and report templates — small, organized, authorized-use only.
 - **[VideoMusicRemover AI](https://github.com/mobadawyx4/VideoMusicRemover-AI)** — Local AI tool that removes background music from videos, keeping speech. FastAPI, React, FFmpeg, TIGER-DnR. [Showcase](https://mobadawyx4.github.io/VideoMusicRemover-AI/)
 
 ## 🛠 What I work with
